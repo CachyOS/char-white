@@ -31,6 +31,7 @@
 # * Numberless icons are from Gravit Designer, under GPL3/MIT
 
 [Icon Theme]
+Inherits=breeze-dark,breeze,hicolor
 Name=char-white
 
 Comment=A fully monochromatic icons theme for users of dark graphic environments
